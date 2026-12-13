@@ -3,6 +3,8 @@
 Founder of [DataLatte](https://datalatte.pro): data-driven marketing for local businesses and startups.
 10+ years in digital marketing (OMD, Dentsu, BBDO, GroupM). Based in Poznań.
 
+📫 [hi@datalatte.pro](mailto:hi@datalatte.pro)
+
 **What I do:** [Google Ads](https://datalatte.pro/services/google-ads) · [Meta Ads](https://datalatte.pro/services/meta-ads) · [Local SEO](https://datalatte.pro/services/local-seo) · [Google Business Profile](https://datalatte.pro/services/google-business-profile) · [AI agents](https://datalatte.pro/services/ai-agents) · [Analytics](https://datalatte.pro/services/analytics)
 
 ### Free tools
